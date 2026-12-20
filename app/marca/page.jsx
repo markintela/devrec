@@ -40,6 +40,9 @@ export default function Marca() {
           <div className="brand-tile" style={{ background: "#f2efe8", color: "#121212", border: "1px solid rgba(18,18,18,.16)" }}>
             <span className="mono">Ambiente REC</span><Logo size={96} mode="rec" />
           </div>
+          <div className="brand-tile" style={{ background: "#121212", color: "#ffffff", gridColumn: "1 / -1" }}>
+            <span className="mono">&gt;DEV branco</span><Logo size={96} promptBranco />
+          </div>
         </div>
         <div className="swatches">
           {cores.map((c) => (
