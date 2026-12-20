@@ -40,7 +40,7 @@ export default async function PortfolioLado({ params }) {
             </div>
             <p className="lead" style={{ opacity: 0.85, maxWidth: 460 }}>
               {dev
-                ? `${items.length} projetos digitais: websites, web apps, lojas online e apps mobile.`
+                ? `${items.length} projetos digitais, entre websites e web apps.`
                 : `${items.length} trabalhos em vídeo e fotografia: videoclipes, casamentos, eventos e 360°. Passe o rato por cima para ver os vídeos.`}
             </p>
           </div>
