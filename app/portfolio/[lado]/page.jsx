@@ -1,14 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPortfolio } from "../../lib/portfolio";
-import { Browser } from "../../components/Frames";
+import DevCard from "../../components/DevCard";
 import RecPortfolio from "../../rec/RecPortfolio";
 import Cta from "../../components/Cta";
 
 // volta a ler o Supabase no máximo a cada minuto (o backoffice também força a atualização)
 export const revalidate = 60;
-
-const host = (url) => url.replace(/^https?:\/\//, "").replace(/\/$/, "");
 
 export function generateStaticParams() {
   return [{ lado: "dev" }, { lado: "rec" }];
@@ -53,21 +51,7 @@ export default async function PortfolioLado({ params }) {
         <div className="wrap">
           {dev ? (
             <div className="dev-grid">
-              {items.map((p) => (
-                <article className="dev-card" key={p.id || p.titulo}>
-                  <Browser kind={p.kind} url={p.url ? host(p.url) : undefined} img={p.img} />
-                  <div className="dev-card-meta">
-                    <h4>
-                      {p.url?.startsWith("http") ? <a href={p.url} target="_blank" rel="noopener noreferrer">{p.titulo} ↗</a> : p.titulo}
-                    </h4>
-                    <span className="mono" style={{ opacity: 0.7 }}>{[p.tipo, p.ano].filter(Boolean).join(" · ")}</span>
-                  </div>
-                  {p.descricao && <p className="dev-card-desc">{p.descricao}</p>}
-                  {(p.cliente || p.stack) && (
-                    <span className="mono" style={{ opacity: 0.5 }}>{[p.cliente, p.stack].filter(Boolean).join(" · ")}</span>
-                  )}
-                </article>
-              ))}
+              {items.map((p) => <DevCard key={p.id || p.titulo} item={p} />)}
             </div>
           ) : (
             <RecPortfolio items={items} />

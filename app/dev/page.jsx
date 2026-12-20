@@ -1,12 +1,10 @@
 import Link from "next/link";
 import { devServicos, devPortfolio, processo } from "../data";
-import { Browser } from "../components/Frames";
+import DevCard from "../components/DevCard";
 import ServiceList from "../components/ServiceList";
 import Cta from "../components/Cta";
 
 export const metadata = { title: "DEV — Websites & Apps" };
-
-const urls = ["marealta.pt", "agenda.studio", "ateliersal.pt", "treinomais.app"];
 
 export default function Dev() {
   return (
@@ -47,16 +45,7 @@ export default function Dev() {
             <span className="mono" style={{ opacity: 0.6 }}>{devPortfolio.length} projetos selecionados</span>
           </div>
           <div className="dev-grid">
-            {devPortfolio.map((p, i) => (
-              <article className="dev-card" key={p.titulo}>
-                <Browser kind={p.kind} url={urls[i]} />
-                <div className="dev-card-meta">
-                  <h4>{p.titulo}</h4>
-                  <span className="mono" style={{ opacity: 0.7 }}>{p.tipo} · {p.ano}</span>
-                </div>
-                <span className="mono" style={{ opacity: 0.5 }}>{p.stack}</span>
-              </article>
-            ))}
+            {devPortfolio.map((p) => <DevCard key={p.titulo} item={p} />)}
           </div>
         </div>
       </section>

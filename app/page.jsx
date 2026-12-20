@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { devServicos, recServicos, recPortfolio, devPortfolio, processo } from "./data";
-import { Frame, Browser } from "./components/Frames";
+import { Frame } from "./components/Frames";
+import DevCard from "./components/DevCard";
 import Cta from "./components/Cta";
 
 export default function Home() {
@@ -104,16 +105,10 @@ export default function Home() {
           <div className="grid-2" style={{ alignItems: "start" }}>
             <div style={{ display: "grid", gap: 18 }}>
               <Frame item={recPortfolio[0]} ratio="tall" />
-              <div className="dev-card">
-                <Browser kind={devPortfolio[1].kind} url="agenda.studio" />
-                <div className="dev-card-meta"><h4>{devPortfolio[1].titulo}</h4><span className="mono">DEV · {devPortfolio[1].tipo}</span></div>
-              </div>
+              <DevCard item={devPortfolio[1]} />
             </div>
             <div style={{ display: "grid", gap: 18, marginTop: "clamp(0px, 8vw, 120px)" }}>
-              <div className="dev-card">
-                <Browser kind={devPortfolio[0].kind} url="marealta.pt" />
-                <div className="dev-card-meta"><h4>{devPortfolio[0].titulo}</h4><span className="mono">DEV · {devPortfolio[0].tipo}</span></div>
-              </div>
+              <DevCard item={devPortfolio[0]} />
               <Frame item={recPortfolio[1]} ratio="wide" />
               <Frame item={recPortfolio[2]} ratio="wide" />
             </div>

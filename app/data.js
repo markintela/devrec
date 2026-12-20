@@ -87,6 +87,13 @@ export const equipa = [
 ];
 
 export const devPortfolio = [
+  { titulo: "Chico Romelo", tipo: "Website", stack: "Next.js · Supabase", kind: "site", url: "https://www.chicoromelo.com", img: "/portfolio/chico-romelo.webp",
+    descricao: "Site oficial da banda de pop rock e MPB em Lisboa: lançamentos, novidades, agenda e imprensa." },
+  { titulo: "Abbey", tipo: "Web App", stack: "Next.js · React · Firebase", kind: "dash", url: "https://www.abbeyplayer.com", img: "/portfolio/abbey-player.webp",
+    descricao: "Player de faixas para bandas: um canal de mistura por instrumento, clique sincronizado e medidor de loudness ao vivo." },
+  { titulo: "Escalada", tipo: "Web App", stack: "Next.js", kind: "dash", url: "https://escalada-iota.vercel.app", img: "/portfolio/escalada.webp",
+    descricao: "Escalas, curso de improviso e teoria no braço do violão e da guitarra, com som e tudo interativo." },
+  // exemplos
   { titulo: "Maré Alta — site da banda", tipo: "Website", stack: "Next.js · CMS", ano: 2026, kind: "site", url: "marealta.pt" },
   { titulo: "Agenda Studio", tipo: "Web App", stack: "React · Node · Postgres", ano: 2026, kind: "dash", url: "agenda.studio" },
   { titulo: "Loja Atelier Sal", tipo: "E-commerce", stack: "Shopify · MB Way", ano: 2025, kind: "shop", url: "ateliersal.pt" },
