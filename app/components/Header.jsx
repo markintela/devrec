@@ -24,7 +24,7 @@ export default function Header() {
     <header className="header">
       <div className="wrap header-in">
         <Link href="/" aria-label="DevRec — início">
-          <Logo size={30} mode={lado} />
+          <Logo size={30} mode={lado} promptBranco />
         </Link>
 
         <nav className="nav" aria-label="Principal">

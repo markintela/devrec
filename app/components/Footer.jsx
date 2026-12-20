@@ -43,7 +43,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-word" aria-hidden="true">
-          <Logo size="1em" />
+          <Logo size="1em" promptBranco />
         </div>
 
         <div className="footer-bottom">

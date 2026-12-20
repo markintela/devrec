@@ -13,7 +13,7 @@ export default async function PainelLayout({ children }) {
       <header className="admin-bar">
         <div className="wrap">
           <Link href="/admin" aria-label="Backoffice — projetos">
-            <Logo size={24} mode="both" />
+            <Logo size={24} mode="both" promptBranco />
           </Link>
           <nav>
             <Link href="/admin">Projetos</Link>

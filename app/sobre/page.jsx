@@ -25,7 +25,7 @@ export default function Sobre() {
             <p className="lead" style={{ opacity: 0.85 }}>
               A DevRec nasceu da ideia de que uma marca precisa de ser vista em todo o lado — no ecrã do telemóvel, no palco e no dia mais importante da vida de alguém.
             </p>
-            <Logo size={44} />
+            <Logo size={44} promptBranco />
           </div>
         </div>
       </section>

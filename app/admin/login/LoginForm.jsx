@@ -8,7 +8,7 @@ export default function LoginForm() {
 
   return (
     <form className="form admin-login-box" action={acao}>
-      <Logo size={30} mode="both" />
+      <Logo size={30} mode="both" promptBranco />
       <span className="mono" style={{ opacity: 0.6 }}>Backoffice da agência</span>
       <div className="field">
         <label htmlFor="email">Email</label>
