@@ -76,6 +76,7 @@ export default async function Rec() {
             <div className="side-list">
               {["Tours virtuais", "Booth 360", "Partilha imediata", "Google Street View"].map((t) => <span className="chip" key={t}>{t}</span>)}
             </div>
+            <Link href="/cofidis" className="btn btn-red" style={{ marginTop: 28 }}>Ver o piloto Cofidis 360° →</Link>
           </div>
         </div>
       </section>
